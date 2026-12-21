@@ -2,7 +2,7 @@
 title: Publications
 permalink: /publications/
 description: Publications and presentations by Ryota Takatsuki.
-synced: 2026-11-14
+synced: 2026-12-21
 ---
 
 <p class="heading-note"><strong>Bold</strong>: my name · *: corresponding author</p>
